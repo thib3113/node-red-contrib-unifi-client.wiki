@@ -7,3 +7,5 @@ Configure it :
 * strictSSL : Is your SSL certificate valid ? or only self signed ? Setting it to false will allow self signed certificates
 * UserName : the userName of your user (local account prefered, without 2FA) . It can be better to create a new user, only for node-red.
 * password : the password of your user
+
+![configuration panel screenshot](https://github.com/thib3113/node-red-contrib-unifi-client/blob/main/documentation/unifi-controller/unifi-controller.png?raw=true)
