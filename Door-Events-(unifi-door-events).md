@@ -8,12 +8,15 @@ This node need a "clock", so you need to add an `inject` node before, sending ms
 
 To test and or debug, you can use the buton to check manually .
 
+![basic flow example screenshot](https://github.com/thib3113/node-red-contrib-unifi-client/blob/main/documentation/unifi-door-events/door-events-default.png?raw=true)
+
 ## More Advanced use
 
 Sometimes, you need to choose from when you want to check the events, or you want to use the same timer for all, so, you can send a msg containing `until` . `until` need to be a millisecond timestamp . 
 
 Here is an example : 
 
+![advanced use example screenshot](https://github.com/thib3113/node-red-contrib-unifi-client/blob/main/documentation/unifi-door-events/door-events-advanced.png?raw=true)
 
 the function block contain this code : 
 ```
